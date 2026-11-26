@@ -3,5 +3,5 @@ Birthday Reminder App developed by K. Francis Cochran
 
 Client Brief: Documents\mtm6302-milestone-1-bano0010.pdf
 Client Communication: Documents\mtm6302-client-communication.pdf
-Wireframes:
+Wireframes: Documents\birthday-reminder-wireframes.pdf
 Plan:
