@@ -13,13 +13,30 @@
 
     <header class="header">
         <img src="/cake-calendar.png" alt="decorative graphic of a standing calendar card with a birthday cake instead of the date">
-        <h1>Birthday Reminders</h1>
-        <p>Never forget an important birthday.</p>
+        <div class="header-container">
+            <h1>Birthday Reminders</h1>
+            <p>Never forget an important birthday.</p>
+        </div>
     </header>
 
-    <main class="saved-birthdays">
-        <h2>Saved Birthdays</h2>
-        <p>Have you bought a gift?</p>
+    <main>
+        <div class="add-birthday">
+            <!-- adds the form -->
+            <form action="">
+                <!-- adds the Name text field -->
+                <label for="name">Name:</label><br>
+                <input required type="text">
+                <!-- adds the Birthday date field -->
+                <label for="birthday">Birthday:</label>
+                <input required type="date" id="birthday" name="birthday">
+                <!-- adds Submit button -->
+                <input type="submit">
+            </form>
+        </div>
+        <div class="saved-birthdays">
+            <h2>Saved Birthdays</h2>
+            <p>Have you bought a gift?</p>
+        </div>
     </main>
 
     <!-- links JS file -->

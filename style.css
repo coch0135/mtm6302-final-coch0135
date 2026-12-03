@@ -1,8 +1,43 @@
-.header {
-    
+/* formats the body */
+body {
+  font-family: Tahoma, Verdana, sans-serif;
 }
 
+/* formats the header */
+.header {
+    display: flex;
+}
+
+/* formats the header img */
 .header img {
   width: 150px;
   height: auto;
+  padding-right: 10px;
+}
+
+/* formats the form */
+form {
+  /* background-color: yellow; */
+  padding: 15px;
+  background-color: lightyellow;
+}
+
+/* formats the name field of the form */
+input[type=text] {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  box-sizing: border-box;
+  border: 2px solid blue;
+  border-radius: 8px;
+}
+
+/* formats the date field of the form */
+input[type=date] {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  box-sizing: border-box;
+  border: 2px solid blue;
+  border-radius: 8px;
 }
