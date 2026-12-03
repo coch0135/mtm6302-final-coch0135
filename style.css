@@ -6,6 +6,8 @@ body {
 /* formats the header */
 .header {
     display: flex;
+    justify-content: center;
+    margin-bottom: 10px;
 }
 
 /* formats the header img */
@@ -17,9 +19,8 @@ body {
 
 /* formats the form */
 form {
-  /* background-color: yellow; */
+  background-color: lightsteelblue;
   padding: 15px;
-  background-color: lightblue;
 }
 
 /* formats the name field of the form */
@@ -42,6 +43,21 @@ input[type=date] {
   border-radius: 8px;
 }
 
+/* styles the birthday card gallery */
+#gallery {
+  display: grid;
+  gap: 20px;
+}
+
+/* styles individual birthday cards */
+.card {
+  display: flex;
+  justify-content: space-evenly;
+  border: 1px solid black;
+  padding: 10px;
+}
+
+/* styles the birthday card image */
 .card img {
   width: 100px;
   height: auto;
