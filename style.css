@@ -19,7 +19,7 @@ body {
 form {
   /* background-color: yellow; */
   padding: 15px;
-  background-color: lightyellow;
+  background-color: lightblue;
 }
 
 /* formats the name field of the form */
@@ -28,7 +28,7 @@ input[type=text] {
   padding: 12px;
   margin: 10px 0;
   box-sizing: border-box;
-  border: 2px solid blue;
+  border: 2px solid red;
   border-radius: 8px;
 }
 
@@ -38,6 +38,11 @@ input[type=date] {
   padding: 12px;
   margin: 10px 0;
   box-sizing: border-box;
-  border: 2px solid blue;
+  border: 2px solid red;
   border-radius: 8px;
+}
+
+.card img {
+  width: 100px;
+  height: auto;
 }

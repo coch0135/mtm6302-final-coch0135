@@ -51,9 +51,9 @@ function getBirthdays() {
 }
 
 function displayCards() {
-    // pseudocode goes here - reference monsters assignment
+    // pseudocode
 }
 
 function removeBirthday(event) {
-    //pseudocode goes here
+    //pseudocode
 }
