@@ -3,6 +3,12 @@ body {
   font-family: Tahoma, Verdana, sans-serif;
 }
 
+/* adds max width to container per milestone 3 feedback */
+.wrapper {
+  max-width: 1400px;
+  margin-inline: auto;
+}
+
 /* formats the header */
 .header {
     display: flex;
@@ -57,6 +63,12 @@ input[type=date] {
   border: 1px solid black;
   padding: 10px;
   flex-direction: column;
+}
+
+.add-birthday-error {
+  grid-column: 1/span 2;
+  text-align: center;
+  font-style: italic;
 }
 
 /* styles the birthday card image */
