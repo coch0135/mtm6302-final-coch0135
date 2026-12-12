@@ -66,7 +66,7 @@ saves user input form response in $storageKey
 REFLECTION:
 As a client, I enjoyed writing the brief because it was fun to imagine what I wanted for a cat cafe. I was never contacted by the developer who received my brief; if I had been, I would have narrowed the scope of their project significantly since the brief I wrote was a much larger task than the brief I received.
 
-As a developer, I was fortunate to have a relatively straightforward task and a responsive client. I asked for clarification and feedback with each milestone and received confirmation that the project was on track. 
+As a developer, I was fortunate to have a relatively straightforward task and a responsive client. I asked for clarification and feedback with each milestone and received confirmation that the project was on track. I was unpleasantly surprised when the client's final feedback was to ask about "edit a birthday," a feature they thought was main and I thought was optional, so I went back through the paper trail to identify the misunderstanding and proposed a mutually beneficial solution. 
 
 
 CLIENT COMMUNICATION: 
@@ -75,6 +75,8 @@ CLIENT COMMUNICATION:
 03 Dec 2026 - sent progress update and prototype to client for review
 04 Dec 2026 - client approved prototype
 11 Dec 2026 - sent completed app to client for testing
+12 Dec 2026 - client responded that everything looked good except the absence of the "edit a birthday" feature from original client brief
+12 Dec 2026 - advised client that "edit a birthday" and "edit or remove a birthday" were both features in the original client brief and were redundant, resulting in "remove a birthday" being developed and "edit a birthday" being delegated as optional in the planning stages like "current and upcoming birthdays" and ultimately not developed; offered to design both optional features for an additional but discounted rate
 
 DECISIONS:
 in mobile, birthday cards display in one column instead of two as a best practice, in tablet the cards display in two columns, and the desktop display matches the wide-screen wireframes; 
