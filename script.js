@@ -13,26 +13,6 @@
 // ]
 
 let $birthdays = []
-// {
-//         "id": crypto.randomUUID(), 
-//         "name": "Paul McCartney",
-//         "birthday": "1942-06-18"
-//     },
-//     {
-//         "id": crypto.randomUUID(), 
-//         "name": "George Harrison",
-//         "birthday": "1943-02-25"
-//     },
-//     {
-//         "id": crypto.randomUUID(), 
-//         "name": "John Lennon",
-//         "birthday": "1940-10-09"
-//     },
-//     {
-//         "id": crypto.randomUUID(), 
-//         "name": "Ringo Starr",
-//         "birthday": "1940-07-07"
-//     }
 
 // this is the key for where the birthday data is stored in local storage
 const $storageKey = "mtm6302-final-birthdays"
@@ -140,4 +120,10 @@ function removeBirthday(event) {
         // 3. set the $birthdays array to = the $birthdays array with the filter method to filter out any birthday object with an id = clickId
         // 4. call saveBirthdays() to save the new version to local storage
         // 5. call displayCards() to update the display 
+    if(event.target.classList.contains("remove-birthday-btn")){
+        let $clickId = event.target.dataset.id 
+        $birthdays = $birthdays.filter($birthday => $birthday.id !== $clickId)
+        saveBirthdays()
+        displayCards()
+    }
 }
